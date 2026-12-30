@@ -1,8 +1,8 @@
 # CKBQA
 A Chinese KBQA dataset containing both simple questions and complex questions.
 
-For each chinese question, we provide both the gold answers and the gold SPARQL query, so that this dataset can be also applyied in Semantic Parsing task.
-Here is a example:
+Each Chinese question includes gold answers and a SPARQL query for semantic parsing.
+Illustrative record:
 ```
 q1546:列出中国曾获柏林国际电影节金熊奖的导演？
 select ?x where { ?x <职业> <导演>. ?x <国籍> <中华人民共和国>. ?x <主要成就> "威尼斯国际电影节金狮奖". }
@@ -10,6 +10,8 @@ select ?x where { ?x <职业> <导演>. ?x <国籍> <中华人民共和国>. ?x 
 ```
 
 The annotation based on the PKUBASE knowledge base, please click [here](https://pan.baidu.com/s/11vyV_1klxUCefP4ooxKeWA) to download, the extraction code is ```3grq```.
+
+The question in the illustration above asks about the Berlin Golden Bear, while the displayed query names the Venice Golden Lion. For an evaluation example, select a record from the [dataset](data) and verify that the question, query and gold answer refer to the same award before scoring.
 
 # CCKS Evaluation
 From the 2018, we hold the CKBQA evaluation task in [CCKS](http://www.ccks2019.cn/?page_id=62) (China Conference on Knowledge Graph and Semantic Computing).
